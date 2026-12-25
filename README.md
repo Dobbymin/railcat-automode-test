@@ -6,3 +6,5 @@
 node src/cli.mjs echo hello
 npm run lint && npm run typecheck && npm test
 ```
+
+명령 목록은 `src/commands/` 폴더의 파일 이름과 같습니다.
