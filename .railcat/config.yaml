@@ -1,0 +1,4 @@
+github:
+  autoMerge: true
+  requiredChecks: [lint, typecheck, test]
+  parallel: 2
